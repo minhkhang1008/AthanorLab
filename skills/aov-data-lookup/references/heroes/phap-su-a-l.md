@@ -3,7 +3,6 @@
 ## Aleister (`aleister`)
 - **Vai trò:** Pháp sư | **Loại ST:** Phép/Chuẩn | **Chống chịu/Tầm:** squishy / ranged
 - **Cơ chế:** hard-cc, true-dmg
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3377 | phys_atk_lv1: 170 | magic_atk_lv1: 0 | armor_lv1: 133 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 490 | move_speed: 350.0 | attack_range: ranged | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Ma thuật đen:** Nội tại: Aleister nguyền rủa một mục tiêu với mỗi kỹ năng thứ 3. Mỗi lần cộng dồn thứ 3 sẽ kích hoạt một vụ nổ gây sát thương chuẩn.
@@ -65,7 +64,6 @@
 ## D’Arcy (`darcy`)
 - **Vai trò:** Pháp sư | **Loại ST:** Phép | **Chống chịu/Tầm:** squishy / long-ranged
 - **Cơ chế:** hard-cc, slow, mobility, sustain, immune-untargetable
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3438 | phys_atk_lv1: 165 | magic_atk_lv1: 0 | armor_lv1: 137 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 490 | move_speed: 360.0 | attack_range: ranged | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Hồ sơ chiến thuật (Curated):**
   - **D’Arcy Đường giữa Dồn sát thương theo Ma trận** (Early 2.5/5 · Mid 4/5 · Late 4.5/5) | Power Spikes: Cấp 4 có Ma trận kéo mục tiêu về điểm đã đặt., Hai món phép lõi tăng sức ép của Lập phương cường hóa và chuỗi chiêu quanh Ma trận.
@@ -171,6 +169,7 @@
 ## Ignis (`ignis`)
 - **Vai trò:** Pháp sư | **Loại ST:** Phép/Chuẩn | **Chống chịu/Tầm:** squishy / ranged
 - **Cơ chế:** hard-cc, slow, mobility, shield, sustain, true-dmg
+- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **25.11.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3555 | phys_atk_lv1: 160 | magic_atk_lv1: 0 | armor_lv1: 139 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 490 | move_speed: 360.0 | attack_range: ranged | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Hỏa Hồn:** Nội tại: Hoả cầu trúng đích khiến các nạn nhân phải gánh chịu hiệu ứng Hỏa hồn, hiệu ứng kéo dài 2.5 giây. Chiêu thức tiếp theo của Ignis nếu kích phát Hỏa hồn sẽ được cường hóa và hồi máu cho Ignis.
@@ -243,7 +242,6 @@
 ## Lauriel (`lauriel`)
 - **Vai trò:** Pháp sư | **Loại ST:** Phép/Chuẩn | **Chống chịu/Tầm:** squishy / ranged
 - **Cơ chế:** slow, mobility, sustain, true-dmg
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3369 | phys_atk_lv1: 167 | magic_atk_lv1: 0 | armor_lv1: 133 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 490 | move_speed: 350.0 | attack_range: ranged | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Trời Phạt:** Nội tại: Các chiêu thức trúng đích của Lauriel sẽ khắc dấu ấn Trời phạt lên mục tiêu. Khi đạt đủ 4 lần tích lũy, dấu ấn sẽ bùng nổ giúp Lauriel hồi máu, gây sát thương chuẩn diện rộng kèm hiệu ứng làm chậm tốc chạy giảm dần lên mục tiêu.

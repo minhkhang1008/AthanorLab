@@ -15,7 +15,6 @@
 ## Amily (`amily`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Vật lý/Phép | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, slow, mobility, sustain, immune-untargetable
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3725 | phys_atk_lv1: 176 | magic_atk_lv1: 0 | armor_lv1: 153 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 440 | move_speed: 380.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Đơn đả độc cước:** Nội tại: Amily sở hữu khả năng chiến đấu điêu luyện đến mức các đòn đánh thường và Liên hoàn cước chỉ trúng một mục tiêu sẽ gây thêm 50% sát thương
@@ -66,7 +65,6 @@
 ## Ata (`ata`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Vật lý | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, slow, mobility, immune-untargetable
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3720 | phys_atk_lv1: 156 | magic_atk_lv1: 0 | armor_lv1: 145 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 0 | move_speed: 380.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Biển sâu chúc phúc:** Ata khi mất máu sẽ kích hoạt thanh máu ảo. Trong thời gian máu ảo còn tồn tại, hắn sẽ hồi lại phần máu ảo đó dựa trên sát thương gây ra.
@@ -182,6 +180,7 @@
 ## Lữ Bố (`lu-bo`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Vật lý | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, slow, sustain
+- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **09.12.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3781 | phys_atk_lv1: 174 | magic_atk_lv1: 0 | armor_lv1: 150 | armor_display_pct: 20 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 0 | move_speed: 380.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Chúa tể:** "Nội tại: Giảm 1 giây hồi chiêu của Phương thiên họa kích bất cứ khi nào Lữ Bố đánh trúng mục tiêu bằng chiêu thức hay đòn đánh thường. Mỗi lần sử dụng kỹ năng sẽ tăng tốc đánh, nhiều nhất cộng dồn 10 lần, duy trì trong thời gian ngắn."

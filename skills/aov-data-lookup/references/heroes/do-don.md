@@ -15,7 +15,7 @@
 ## Baldum (`baldum`)
 - **Vai trò:** Đỡ đòn | **Loại ST:** Vật lý/Phép | **Chống chịu/Tầm:** tank / melee
 - **Cơ chế:** hard-cc, slow, percent-hp, immune-untargetable
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
+- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **09.12.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3720 | phys_atk_lv1: 168 | magic_atk_lv1: 0 | armor_lv1: 159 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 420 | move_speed: 370.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Cường tráng:** Baldum mặc định tăng thêm 18% giáp Mỗi đòn đánh thường của Baldum gây thêm sát thương phép
@@ -125,7 +125,6 @@
 ## Toro (`toro`)
 - **Vai trò:** Đỡ đòn | **Loại ST:** Vật lý | **Chống chịu/Tầm:** tank / melee
 - **Cơ chế:** hard-cc, slow, mobility, shield, sustain, percent-hp, immune-untargetable
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3800 | phys_atk_lv1: 175 | magic_atk_lv1: 0 | armor_lv1: 160 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Chiến ý | max_resource: 200 | move_speed: 370.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Hồ sơ chiến thuật (Curated):**
   - **Toro Trợ thủ Mở giao tranh và Chắn tuyến** (Early 3.5/5 · Mid 4.5/5 · Late 4/5) | Power Spikes: Có Chiêu 1 và 2 để hất tung, lấy lá chắn và làm mới Sừng trâu nếu điều kiện Chiêu 2 thỏa., Cấp 4 có Đại địa chấn chia đội hình và có thể dùng Sừng trâu trong lúc tung chiêu.

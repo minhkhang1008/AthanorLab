@@ -86,7 +86,6 @@
 ## Roxie (`roxie`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Phép | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, slow, mobility, shield, sustain, immune-untargetable
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3815 | phys_atk_lv1: 170 | magic_atk_lv1: 0 | armor_lv1: 145 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 460 | move_speed: 380.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Cuốc lửa:** Mỗi 50 máu tối đa Roxie có, cô được tăng thêm 1 công phép Đòn đánh thường thứ ba lên kẻ địch sẽ giúp Roxie hồi 8% năng lượng tối đa, và đánh dấu Cuốc lửa lên nạn nhân trong 5 giây
@@ -99,7 +98,6 @@
 ## Ryoma (`ryoma`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Vật lý | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, mobility, sustain
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **28.09.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3500 | phys_atk_lv1: 170 | magic_atk_lv1: 0 | armor_lv1: 142 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Nhuệ khí | max_resource: 100 | move_speed: 390.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Kiếm Quyết:** Nội tại: Sau mỗi 5 giây, đòn đánh kế của Ryoma sẽ phóng ra kiếm khí gây sát thương vật lý đồng thời giàm tốc chạy của những kẻ địch trúng chiêu. Nạn nhân trúng rìa chiêu sẽ phải chịu thêm sát thương.
@@ -112,6 +110,7 @@
 ## Skud (`skud`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Vật lý/Phép | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, slow, mobility, sustain
+- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **09.12.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3865 | phys_atk_lv1: 160 | magic_atk_lv1: 0 | armor_lv1: 141 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 420 | move_speed: 380.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Sôi máu:** Nội tại: Skud được tăng máu tối đa. Khi tấn công mục tiêu có ít máu tối đa hơn mình, mỗi đòn đánh của Skud sẽ gây thêm sát thương phép (sát thương gây thêm sẽ không chí mạng).
@@ -167,7 +166,7 @@
 ## Triệu Vân (`trieu-van`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Vật lý/Chuẩn | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, slow, sustain, true-dmg, percent-hp, immune-untargetable
-- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **15.10.2026** -> kiểm tra `patches_latest.md`.
+- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **09.12.2026, 15.10.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3784 | phys_atk_lv1: 168 | magic_atk_lv1: 0 | armor_lv1: 135 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 430 | move_speed: 370.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Long tướng:** "Nội tại: Mỗi điểm hạ hoặc phụ tăng cho Triệu Vân một ít công vật lý. Cộng dồn 20 lần. Mỗi một điểm hạ hoặc phụ hồi cho Triệu Vân 5% máu tối đa"
@@ -216,6 +215,7 @@
 ## Yan (`yan`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Vật lý | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, slow, mobility, sustain, immune-untargetable
+- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **09.12.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3575 | phys_atk_lv1: 165 | magic_atk_lv1: 0 | armor_lv1: 145 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Năng lượng | max_energy: 440 | move_speed: 380.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Thiên sơn kiếm:** Mỗi khi dùng chiêu 1, chiêu 2, Yan được tích 1 cộng dồn. Đủ 2 cộng dồn sẽ được cường hóa đòn đánh thường tiếp theo. Căn cứ theo chiêu nào dùng trước đó để có hiệu ứng cường hóa riêng. Đánh trúng tướng địch giúp bản thân nhận được hồi máu và tăng tốc đánh.
@@ -228,6 +228,7 @@
 ## Yena (`yena`)
 - **Vai trò:** Đấu sĩ | **Loại ST:** Vật lý | **Chống chịu/Tầm:** bruiser / melee
 - **Cơ chế:** hard-cc, slow, mobility, immune-untargetable
+- **Cảnh báo Patch gần đây:** Có chỉnh sửa ngày **25.11.2026** -> kiểm tra `patches_latest.md`.
 - **Chỉ số in-game (17.11.2026):** hp_lv1: 3663 | phys_atk_lv1: 170 | magic_atk_lv1: 0 | armor_lv1: 144 | armor_display_pct: 0 | magic_def_lv1: 80 | magic_def_display_pct: 0 | resource: Nhuệ khí | max_resource: 100 | move_speed: 380.0 | attack_range: melee | physical_penetration_flat: 0 | physical_penetration_pct: 0 | magic_penetration_flat: 0 | magic_penetration_pct: 0 | bonus_attack_speed_pct: 0 | critical_rate_pct: 0 | critical_damage_pct: 200 | life_steal_pct: 0 | magic_life_steal_pct: 0 | cooldown_reduction_pct: 0
 - **Kỹ năng (Official):**
   - **Nội tại - Bán nguyệt trảm:** Khi Yena dùng Song đao, cô được tăng tốc chạy. Đặc biệt mỗi lần cô sát thương tướng địch sẽ gây kèm hiệu ứng Nguyệt trảm; khi tích đủ 5 điểm cộng dồn hiệu ứng Yena sẽ gây sát thương vật lý, đồng thời khiến mục tiêu bị câm lặng và giảm tốc chạy. Yena cần có một khoảng thời gian hồi trước khi có thể áp dụng Nguyệt trảm lên cùng một kẻ địch. Khi Yena dùng Nguyệt đao, cô bị giảm tốc đánh, nhưng bù lại được tăng sát thương gây ra. Chưa hết, suốt thời gian Yena tung các kỹ năng, cô được miễn hiệu ứng và miễn thương.
